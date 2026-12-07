@@ -327,5 +327,48 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   play.addEventListener("click",run);
 })();
 </script>
+<script>
+/* Tells Vishal when this page is opened and keeps a recording of the visit (rrweb, on cordane.in's own storage;
+   nothing typed is kept). Open the page once with ?me to stop your own visits from counting on this browser. */
+(function(){try{
+  var API="https://cordane.in",PAGE="sanah-idris",mine=false;
+  try{if(/[?&]me\b/.test(location.search))localStorage.setItem("vp.me","1");mine=localStorage.getItem("vp.me")==="1"}catch(e){}
+  if(mine||navigator.webdriver||!/^(www\.)?vishalpandey\.ai$/.test(location.hostname))return;
+  var K="vp.prid",o=null,now=Date.now();try{o=JSON.parse(sessionStorage.getItem(K)||"null")}catch(e){}
+  var rid,page;
+  if(o&&o.id&&now-o.t<1800000){rid=o.id;page=(o.p||0)+1}else{var a=new Uint8Array(8);crypto.getRandomValues(a);
+    rid=new Date().toISOString().slice(0,10).replace(/-/g,"")+Array.prototype.map.call(a,function(b){return("0"+b.toString(16)).slice(-2)}).join("");page=0}
+  function save(){try{sessionStorage.setItem(K,JSON.stringify({id:rid,t:Date.now(),p:page}))}catch(e){}}
+  save();
+  function send(url,b,keep){return fetch(url,{method:"POST",body:b,keepalive:keep,credentials:"omit",headers:{"content-type":"text/plain"}})}
+  function post(url,b,keep){try{keep=!!keep&&(b.size||b.length)<60000;send(url,b,keep).catch(function(){if(keep)send(url,b,false).catch(function(){})})}catch(e){}}
+  var buf=[],seq=0;
+  function flush(how){if(!buf.length)return;var body=JSON.stringify(buf);buf=[];save();
+    var url=API+"/v1/rec?rid="+rid+"&p="+page+"&s="+(seq++),keep=how!=="tick";
+    if(how!=="leave"&&window.CompressionStream){new Response(new Blob([body]).stream().pipeThrough(new CompressionStream("gzip"))).blob()
+      .then(function(b){post(url+"&z=1",b,keep)},function(){post(url,body,keep)})}else post(url,body,keep)}
+  function rec(){var r=window.rrwebRecord;if(!r||!r.record)return;
+    r.record({emit:function(e){buf.push(e)},maskAllInputs:true,slimDOMOptions:"all",recordCanvas:false,
+      sampling:{mousemove:false,scroll:150,media:800,input:"last"},errorHandler:function(){return true}});
+    setTimeout(function(){flush("tick")},300);setInterval(function(){flush("tick")},5000)}
+  var sc=document.createElement("script");sc.src="/vendor/rrweb-record-2.2.2.min.js";sc.async=true;sc.onload=rec;document.head.appendChild(sc);
+
+  var seen=0,depth=0,did=[],opened=false,read=false,from="";
+  try{var q=new URLSearchParams(location.search);from=q.get("utm_source")||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"")}catch(e){}
+  if(!from&&/LinkedInApp/i.test(navigator.userAgent))from="linkedin app";
+  function tell(d,keep){d.page=PAGE;d.rid=rid;post(API+"/v1/rec/opened",JSON.stringify(d),keep)}
+  function note(x){if(did.indexOf(x)<0)did.push(x)}
+  function finish(){if(!opened||read)return;read=true;tell({kind:"read",secs:Math.round(seen/1000),depth:depth,did:did},true)}
+  setInterval(function(){if(document.visibilityState!=="visible")return;seen+=500;
+    var h=document.documentElement,d=Math.round(100*(scrollY+innerHeight)/Math.max(1,h.scrollHeight));if(d>depth)depth=Math.min(100,d);
+    if(!opened&&seen>=3000){opened=true;tell({kind:"open",from:from},false)}},500);
+  document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("a,button");if(!t)return;
+    if(t.id==="play")note("played the visit demo");else if(/linkedin/.test(t.href||""))note("tapped Reply on LinkedIn");
+    else if(/^mailto:/.test(t.href||""))note("tapped Email");else if(/cordane\.in/.test(t.href||""))note("opened cordane.in");
+    else if(/11cross/.test(t.href||""))note("opened 11cross.com")},true);
+  document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"){flush("hide");if(seen>=45000)finish()}});
+  window.addEventListener("pagehide",function(){flush("leave");finish()});
+}catch(e){}})();
+</script>
 </body>
 </html>

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>For Sanah Idris: the online home your fragrance deserves</title>
+<meta name="description" content="A proposal for your luxury fragrance store, designed, built and looked after by one person.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelain:#f3eee6; --glaze:#faf7f1; --bottle:#0f0d0b; --moss:#6d655a;
+  --juice:#a8743a; --juice2:#d9b27c; --rule:#ddd5c8; --rule-d:#2b2620; --mist:#a39a8c;
+  --serif:"Cormorant Garamond","Cormorant",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--porcelain);color:var(--bottle);font:300 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--juice);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.quiet{color:var(--moss)}
+.on-dark{background:var(--bottle);color:var(--glaze)}
+.on-dark .quiet{color:var(--mist)}
+
+/* ---------- opening: warm light through amber glass, nothing else ---------- */
+.open{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;background:var(--bottle);color:var(--glaze)}
+.glow{position:absolute;inset:0;pointer-events:none}
+.glow i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.5;animation:drift 22s ease-in-out infinite alternate}
+.glow i:nth-child(1){width:46vw;height:46vw;left:27vw;top:38%;background:#b8742c}
+.glow i:nth-child(2){width:30vw;height:30vw;left:12vw;top:8%;background:#5e2f10;animation-duration:28s;animation-direction:alternate-reverse}
+.glow i:nth-child(3){width:24vw;height:24vw;right:10vw;top:22%;background:#e2bd80;opacity:.2;animation-duration:34s}
+@keyframes drift{from{transform:translate3d(-4%,3%,0) scale(1)}to{transform:translate3d(5%,-5%,0) scale(1.14)}}
+.grain{position:absolute;inset:0;width:100%;height:100%;opacity:.16;mix-blend-mode:overlay;pointer-events:none}
+.open .wrap{position:relative;width:100%}
+.mast{display:flex;justify-content:space-between;gap:20px;padding-top:30px;font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mist)}
+.mast strong{font-weight:400;color:var(--glaze)}
+.open-mid{flex:1;display:flex;align-items:center;text-align:center;padding:80px 0 110px}
+.for{font-size:.76rem;letter-spacing:.34em;text-transform:uppercase;color:var(--juice2);margin-bottom:34px}
+.open h1{font-size:clamp(2.7rem,6vw,5.3rem);line-height:1.04;max-width:17ch;margin:0 auto}
+.open h1 i{font-style:italic}
+.open .say{max-width:34em;margin:34px auto 44px;font-size:1.08rem;color:#d8cfc2}
+.act{display:flex;flex-wrap:wrap;gap:14px}
+.open .act{justify-content:center}
+.btn{display:inline-block;padding:17px 34px;background:var(--bottle);color:var(--glaze);text-decoration:none;font:400 .74rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;border:1px solid var(--bottle);cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.btn:hover{background:var(--juice);border-color:var(--juice)}
+.btn[disabled]{opacity:.55;cursor:default}
+.btn.line{background:transparent;color:var(--bottle)}
+.btn.line:hover{background:var(--bottle);color:var(--glaze);border-color:var(--bottle)}
+.on-dark .btn{background:var(--glaze);border-color:var(--glaze);color:var(--bottle)}
+.on-dark .btn:hover{background:var(--juice2);border-color:var(--juice2)}
+.on-dark .btn.line{background:transparent;color:var(--glaze);border-color:rgba(250,247,241,.28)}
+.on-dark .btn.line:hover{border-color:var(--glaze);background:transparent}
+.open h1,.open .for,.open .say,.open .act{animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}
+.open h1{animation-delay:.15s}.open .say{animation-delay:.4s}.open .act{animation-delay:.6s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ---------- sections ---------- */
+.part{padding:128px 0}
+.part h2{font-size:clamp(2.1rem,4vw,3.3rem);line-height:1.08;max-width:18ch}
+.part .lede{max-width:36em;margin-top:22px;font-size:1.08rem}
+
+/* the composition: three notes, widening like the pyramid on a perfumer's sheet */
+.pyramid{margin-top:64px;display:grid;gap:14px;justify-items:center}
+.note{width:100%;background:var(--glaze);border:1px solid var(--rule);padding:34px 38px;display:grid;grid-template-columns:230px 1fr;gap:34px}
+.note.top{max-width:720px}.note.heart{max-width:920px}.note.base{max-width:1120px;background:var(--bottle);color:var(--glaze);border-color:var(--bottle)}
+.note h3{font-size:2.2rem;line-height:1.05;font-style:italic}
+.note .when{margin-top:8px;font-size:.92rem;color:var(--moss)}
+.note.base .when{color:var(--mist)}
+.note ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 34px}
+.note.base ul{grid-template-columns:repeat(3,1fr)}
+.note li b{display:block;font-weight:500;margin-bottom:2px}
+.note li span{font-size:.95rem;color:var(--moss)}
+.note.base li span{color:var(--mist)}
+
+/* two houses */
+.houses{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:60px}
+.house{display:block;text-decoration:none}
+.house .shot{border:1px solid var(--rule-d);overflow:hidden;background:#000}
+.house img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.house:hover img{transform:scale(1.025)}
+.house h3{font-size:2.1rem;margin-top:22px}
+.house p{margin-top:8px;max-width:32em;color:var(--mist);font-size:.98rem}
+.house u{display:inline-block;margin-top:12px;text-underline-offset:5px;text-decoration-color:var(--juice2);color:var(--juice2)}
+.plain{margin-top:60px;padding-top:26px;border-top:1px solid var(--rule-d);max-width:44em;font-size:1rem}
+
+/* the replay demonstration */
+.demo{display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:center;margin-top:64px}
+.phone{width:300px;height:590px;border-radius:38px;background:var(--bottle);padding:12px;box-shadow:0 40px 70px -40px rgba(21,32,28,.6);position:relative}
+.screen{width:100%;height:100%;border-radius:28px;overflow:hidden;background:#f4efe8;position:relative}
+.page{position:absolute;inset:0 0 auto 0;will-change:transform;font-size:12px;color:#2a221c}
+.p-nav{display:flex;justify-content:space-between;padding:16px 18px;font-family:var(--serif);font-size:15px;letter-spacing:.2em}
+.p-hero{height:290px;background:linear-gradient(170deg,#e9dccb,#d9c3a8);display:grid;place-items:center}
+.p-hero svg{height:210px}
+.p-body{padding:18px}
+.p-body h4{margin:0;font:400 24px/1.1 var(--serif)}
+.p-body small{color:#84776a}
+.p-price{margin:10px 0 14px;font-size:15px}
+.p-notes{display:grid;gap:8px;margin:14px 0 18px}
+.p-notes div{display:flex;justify-content:space-between;border-bottom:1px solid #dccfbf;padding-bottom:7px}
+.p-notes em{font-family:var(--serif);font-size:14px}
+.p-btn{background:#2a221c;color:#f4efe8;text-align:center;padding:13px;border-radius:2px;font-weight:500}
+.p-bag{margin-top:22px;border:1px solid #dccfbf;padding:14px;background:#fbf8f3}
+.p-bag div{display:flex;justify-content:space-between;padding:4px 0}
+.p-bag .ship{color:#a4441e;font-weight:600}
+.touch{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:rgba(185,105,29,.35);border:2px solid var(--juice);left:138px;top:355px;opacity:0;pointer-events:none}
+.bar{position:absolute;left:12px;right:12px;bottom:-26px;height:3px;background:var(--rule);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--juice)}
+.log h3{font-size:1.9rem;line-height:1.1;max-width:20ch}
+.log ol{list-style:none;margin:26px 0 28px;padding:0;border-top:1px solid var(--rule)}
+.log li{display:grid;grid-template-columns:58px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--rule);color:var(--moss);transition:color .3s}
+.log li time{font-variant-numeric:tabular-nums}
+.log li.on{color:var(--bottle)}
+.log li.on b{color:var(--juice)}
+.log li b{font-weight:500;color:inherit}
+.log .small{font-size:.88rem;margin-top:16px}
+
+/* the formula: figures set like a perfumer's sheet */
+dl{margin:0}
+.formula{margin-top:54px;border-top:2px solid var(--bottle);max-width:860px}
+.formula div{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule)}
+.formula dt{font-size:1.02rem}
+.formula dt small{display:block;color:var(--moss);font-size:.88rem}
+.formula dd{margin:0;font:400 2.2rem/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+
+/* the order of work: a real sequence */
+.order{margin-top:60px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--rule-d)}
+.order div{padding:26px 26px 0 0}
+.order div+div{padding-left:26px;border-left:1px solid var(--rule-d)}
+.order span{font:italic 400 1.1rem var(--serif);color:var(--juice2)}
+.order h3{font-size:1.7rem;margin:8px 0 10px}
+.order p{font-size:.95rem;color:var(--mist)}
+
+.close{padding:128px 0 120px;border-top:1px solid var(--rule-d)}
+.close h2{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.04;max-width:15ch}
+.close p{max-width:34em;margin:28px 0 36px;font-size:1.1rem;color:var(--mist)}
+footer{padding:24px 0 36px;background:var(--bottle);color:var(--mist);font-size:.86rem;border-top:1px solid var(--rule-d)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  body{font-size:16px}.wrap{padding:0 20px}.part{padding:76px 0}
+  .glow i{filter:blur(70px)}.glow i:nth-child(1){width:90vw;height:90vw;left:5vw}.open-mid{padding:60px 0 80px}
+  .mast span:last-child{display:none}.btn{width:100%;text-align:center}
+  .note,.note.base ul,.note ul{grid-template-columns:1fr}.note{padding:26px 22px;gap:20px}
+  .houses,.demo{grid-template-columns:1fr}.demo{gap:56px;justify-items:center}.log{width:100%}
+  .order{grid-template-columns:1fr 1fr}.order div{padding:22px 16px 22px 0}.order div+div{padding-left:0;border-left:0}
+  .order div:nth-child(even){padding-left:16px;border-left:1px solid var(--rule-d)}
+  .formula dd{font-size:1.7rem}
+}
+@media (prefers-reduced-motion:reduce){.glow i,.open h1,.open .for,.open .say,.open .act{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="open on-dark">
+  <div class="glow" aria-hidden="true"><i></i><i></i><i></i></div>
+  <svg class="grain" aria-hidden="true"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+  <div class="wrap"><div class="mast"><span><strong>Vishal Pandey</strong></span><span>December 2026</span></div></div>
+  <div class="open-mid"><div class="wrap">
+    <p class="for">A proposal for Sanah Idris</p>
+    <h1>The online home your fragrance <i>deserves.</i></h1>
+    <p class="say">You are launching a luxury fragrance in 2027 and want one person, not an agency, to create its online store. I have spent around ten years in e-commerce, worked with India's top 100 online brands, and today run two brands of my own. I would love to build yours with you, step by step.</p>
+    <div class="act">
+      <a class="btn" href="https://www.linkedin.com/in/thevishalpandey" target="_blank" rel="noopener">Reply on LinkedIn</a>
+      <a class="btn line" href="#composition">Read the proposal</a>
+    </div>
+  </div></div>
+</header>
+
+<section class="part" id="composition">
+  <div class="wrap">
+    <h2>Everything I will build for you.</h2>
+    <p class="lede quiet">Three parts: what a visitor sees first, what makes them buy, and what keeps the shop growing after launch day. Each one is shaped around your taste and your decisions.</p>
+    <div class="pyramid">
+      <div class="note top">
+        <div><h3>The first impression</h3><p class="when">What a visitor sees in the first ten seconds</p></div>
+        <ul>
+          <li><b>A look that is only yours</b><span>Designed from your bottle, your box and your taste, so the website feels like part of the same brand. Not a ready-made design that other shops share.</span></li>
+          <li><b>A waiting list before launch</b><span>A beautiful page that goes up early, so people are already waiting on the day you open.</span></li>
+        </ul>
+      </div>
+      <div class="note heart">
+        <div><h3>The reasons to buy</h3><p class="when">What makes them stay and order</p></div>
+        <ul>
+          <li><b>Pages that make people imagine the scent</b><span>Nobody can smell a screen, so the words, pictures and notes have to do it for them.</span></li>
+          <li><b>An easy way to try first</b><span>Sample sets for new customers, with the price taken off when they come back for a full bottle.</span></li>
+          <li><b>Paying takes seconds</b><span>Apple Pay, cards and pay-later, with gift wrapping and a handwritten-style note for presents.</span></li>
+          <li><b>A shop you can run yourself</b><span>Change a price, add a new scent or swap a photograph in minutes, with no need to call me.</span></li>
+        </ul>
+      </div>
+      <div class="note base">
+        <div><h3>The growth after launch</h3><p class="when">What keeps the shop improving</p></div>
+        <ul>
+          <li><b>Watch how people shop</b><span>See a visit played back like a film, and exactly where someone changed their mind.</span></li>
+          <li><b>Your shop messages you</b><span>A note on your phone when someone lingers over a bottle, fills a bag or buys.</span></li>
+          <li><b>Know what brought each buyer</b><span>Instagram, an advert, a friend's link: you see what is working and what is wasted money.</span></li>
+          <li><b>A gentle nudge for the undecided</b><span>If someone leaves without paying, a polite note reaches them with their bag kept ready.</span></li>
+          <li><b>Adverts that find the right people</b><span>On Instagram and Google, including a quiet reminder for those who looked and left.</span></li>
+          <li><b>Someone always at the counter</b><span>A helper on the site answers "which one for evenings?" at any hour, in your words.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part on-dark">
+  <div class="wrap">
+    <h2>Two brands I built from nothing.</h2>
+    <p class="lede quiet">The name, the look, the shop, the deliveries and the advertising, all done by me, and both still run by me today. They look nothing alike, which is the point: the design follows the brand, not my habits.</p>
+    <div class="houses">
+      <a class="house" href="https://cordane.in" target="_blank" rel="noopener">
+        <div class="shot"><img src="cordane-home.jpg" alt="The Cordane home page" width="1280" height="800" loading="lazy"></div>
+        <h3>Cordane</h3>
+        <p>Men's leather shoes, handmade in India. A calm, magazine-like shop with 36 styles, seasonal sales and next-day delivery in its home city. Paid orders arrive most days.</p>
+        <u>Open cordane.in</u>
+      </a>
+      <a class="house" href="https://11cross.com" target="_blank" rel="noopener">
+        <div class="shot"><img src="11cross-home.jpg" alt="The 11 Cross home page" width="1280" height="800" loading="lazy"></div>
+        <h3>11 Cross</h3>
+        <p>One canvas sneaker in five colours. Loud and playful, built around a single choice: pick your colour.</p>
+        <u>Open 11cross.com</u>
+      </a>
+    </div>
+    <p class="plain quiet">Your store would be built on Shopify, as you asked, so it is yours to keep and easy for anyone to help with later. Everything you see on this page comes with it.</p>
+  </div>
+</section>
+
+<section class="part">
+  <div class="wrap">
+    <h2>See one visit, start to finish.</h2>
+    <p class="lede quiet">Imagine standing quietly in your own boutique, watching how people browse. Press play to see a made-up visit to a fragrance shop. I watch real ones on my own shops every day, and it is how I find what loses a sale.</p>
+    <div class="demo">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="page" id="page">
+            <div class="p-nav"><span>MAISON</span><span>Bag</span></div>
+            <div class="p-hero"><svg viewBox="0 0 120 210"><rect x="42" y="0" width="36" height="36" rx="2" fill="#2a221c"/><rect x="50" y="36" width="20" height="12" fill="#b9ab98"/><rect x="12" y="48" width="96" height="158" rx="6" fill="#f7f1e8" stroke="#2a221c"/><rect x="18" y="78" width="84" height="122" rx="3" fill="#c0792b"/><rect x="36" y="106" width="48" height="48" fill="#f7f1e8"/></svg></div>
+            <div class="p-body">
+              <h4>Noir Ambré</h4><small>Eau de parfum, 50 ml</small>
+              <div class="p-price">£145</div>
+              <div class="p-notes"><div><span>Top</span><em>bergamot, pink pepper</em></div><div><span>Heart</span><em>iris, labdanum</em></div><div><span>Base</span><em>amber, oud, vanilla</em></div></div>
+              <div class="p-btn">Add to bag</div>
+              <div class="p-bag"><div><span>Noir Ambré 50 ml</span><span>£145</span></div><div class="ship"><span>Delivery</span><span>£12</span></div><div><b>Total</b><b>£157</b></div></div>
+              <div style="height:60px"></div>
+            </div>
+          </div>
+          <span class="touch" id="touch"></span>
+        </div>
+        <div class="bar"><i id="bar"></i></div>
+      </div>
+      <div class="log">
+        <h3>What you would see, second by second</h3>
+        <ol id="log">
+          <li data-at="0"><time>0:00</time><span>She arrives from your launch film on Instagram</span></li>
+          <li data-at="2200"><time>0:09</time><span>She scrolls down and stops at the notes</span></li>
+          <li data-at="4600"><time>0:39</time><span>Still reading after 30 seconds. <b>Your phone tells you.</b></span></li>
+          <li data-at="6600"><time>0:47</time><span>She adds the bottle to her bag</span></li>
+          <li data-at="9000"><time>0:58</time><span>She sees £12 delivery and leaves. <b>Now you know what to change.</b></span></li>
+        </ol>
+        <button class="btn" id="play" type="button">Play the visit</button>
+        <p class="small quiet">A demonstration with invented details. Real recordings never show what a visitor types, and only run with their permission.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part" style="padding-top:0">
+  <div class="wrap">
+    <h2>The experience behind it.</h2>
+    <p class="lede quiet">Around ten years in online retail, and real figures from my own shops over the last four weeks.</p>
+    <dl class="formula">
+      <div><dt>Years I have worked in e-commerce<small>Building, selling and advertising online</small></dt><dd>10</dd></div>
+      <div><dt>India's leading online brands I have worked with<small>Early in my career at LimeChat, which serves the country's biggest online shops</small></dt><dd>Top 100</dd></div>
+      <div><dt>Brands I created and run myself<small>Both open today, with Cordane taking orders most days</small></dt><dd>2</dd></div>
+      <div><dt>Of every 100 people shown our adverts, how many came to the shop<small>In the last four weeks</small></dt><dd>5</dd></div>
+      <div><dt>Visitors our adverts brought to the shops<small>In four weeks</small></dt><dd>5,057</dd></div>
+      <div><dt>What each of those visitors cost<small>Converted from rupees</small></dt><dd>2p</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="part on-dark">
+  <div class="wrap">
+    <h2>How we would build it together.</h2>
+    <p class="lede quiet">It is your brand, so nothing is decided without you. At every step I bring ideas and what ten years have taught me, and you choose what feels right.</p>
+    <div class="order">
+      <div><span>first</span><h3>Listen</h3><p>You tell me about the fragrance, your customer and the brands you admire. I come back with two or three looks for you to choose from.</p></div>
+      <div><span>then</span><h3>Design</h3><p>I design each page and show it to you. We change it together until it feels like your brand.</p></div>
+      <div><span>then</span><h3>Build</h3><p>I build the real shop and share it with you as it grows, so you can try it on your own phone and ask for changes.</p></div>
+      <div><span>and after</span><h3>Launch and stay</h3><p>We launch together. After that I stay with you, watching how people shop and improving what loses buyers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark close">
+  <div class="wrap">
+    <h2>Twenty minutes, and I will show you all of it live.</h2>
+    <p>Tell me about the fragrance. I will show you a real visit played back and the messages my shops send me, so you can see it for yourself.</p>
+    <div class="act">
+      <a class="btn" href="https://www.linkedin.com/in/thevishalpandey" target="_blank" rel="noopener">Reply on LinkedIn</a>
+      <a class="btn line" href="mailto:contact@vishalpandey.ai?subject=Fragrance%20store%20proposal">Email contact@vishalpandey.ai</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Composed by Vishal Pandey for Sanah Idris, December 2026</span><a href="https://www.vishalpandey.ai">vishalpandey.ai</a></div></footer>
+
+<script>
+(function(){
+  var page=document.getElementById("page"),touch=document.getElementById("touch"),bar=document.getElementById("bar"),
+      play=document.getElementById("play"),items=[].slice.call(document.querySelectorAll("#log li")),timers=[],T=11000;
+  if(!page.animate){play.hidden=true;items.forEach(function(li){li.classList.add("on")});return}
+  function run(){
+    timers.forEach(clearTimeout);timers=[];items.forEach(function(li){li.classList.remove("on")});
+    play.disabled=true;play.textContent="Playing";
+    page.animate([{transform:"translateY(0)",offset:0},{transform:"translateY(0)",offset:.12},{transform:"translateY(-250px)",offset:.24},
+      {transform:"translateY(-250px)",offset:.66},{transform:"translateY(-400px)",offset:.8},{transform:"translateY(-400px)",offset:1}],{duration:T,easing:"ease-in-out",fill:"forwards"});
+    touch.animate([{opacity:0,transform:"scale(1)",offset:0},{opacity:0,transform:"scale(1)",offset:.57},{opacity:1,transform:"scale(1)",offset:.59},
+      {opacity:1,transform:"scale(.7)",offset:.61},{opacity:0,transform:"scale(1.8)",offset:.66},{opacity:0,transform:"scale(1)",offset:1}],{duration:T});
+    bar.animate([{width:"0"},{width:"100%"}],{duration:T,fill:"forwards"});
+    items.forEach(function(li){timers.push(setTimeout(function(){li.classList.add("on")},+li.dataset.at))});
+    timers.push(setTimeout(function(){play.disabled=false;play.textContent="Play it again"},T));
+  }
+  play.addEventListener("click",run);
+})();
+</script>
+</body>
+</html>
